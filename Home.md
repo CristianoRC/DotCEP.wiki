@@ -4,7 +4,7 @@ wiki
 ============
 
  * [Consultas](www.cristianoprogramador.com)
- * [Formatações](www.cristianoprogramador.com)
+ * [Formatações](https://github.com/CristianoRC/DotCEP/wiki/Formata%C3%A7%C3%A3o)
  * [Validações](www.cristianoprogramador.com)
  * [UF](https://github.com/CristianoRC/DotCEP/wiki/UF)
 
