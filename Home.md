@@ -15,6 +15,6 @@ wiki
 Você pode instalar pelo console do Nuget pelo comando:
 <h4><b><code>Install-Package DotCEP</code>
 
-Ou você pode instalar diretamente pela ferremnta gráfica desponível para o Visual Studio ou Monodevelop, fazendo a pesquisa por DotCet.
+Ou você pode instalar diretamente pela ferremnta gráfica que está desponível para o Visual Studio ou Monodevelop, fazendo a pesquisa por DotCet.
 
-Se você não utiliza o NuGet, você pode fazer o download dos [arquivos](https://github.com/CristianoRC/DotCEP/releases) (recomendo fazer sempre o download da ultima versão), que vem com a biblioteca DotCEP e a Newtonsoft JSON. É preciso referenciar a biblioteca DotCep e também a [Newtonsoft JSON](http://www.newtonsoft.com/json), para funcionar corretamente, pois ela é uma depêndencia.
+Se você não utiliza o NuGet, você pode fazer o download dos [arquivos](https://github.com/CristianoRC/DotCEP/releases) (recomendo fazer sempre o download da ultima versão), que cpntém as bibliotecas DotCEP e Newtonsoft JSON. É preciso referenciar as bibliotecas DotCep e também a [Newtonsoft JSON](http://www.newtonsoft.com/json), no seu projeto, pois ela é uma depêndencia.
