@@ -47,7 +47,7 @@ A saida será: [Enderecos.txt](https://github.com/CristianoRC/DotCEP/blob/master
 ## Consulta de CEP
 
 Você pode obter um CEP atravéz de quatro informações: UF, Cidade, Logradouro e se você quer que retorne esse CEP já formatado. 
-Só irá retornar um valor se as informações repassadas forem únicas, se o logradouro tiver dois ou mais CEP, ele não irá retornar nada, e nesse caso é melhor utilizar a função de `Consultas.ObterListaDeEnderecos();`.
+Só irá retornar um valor se as informações repassadas forem únicas, se o logradouro tiver dois ou mais CEP ele não irá retornar nada, e nesse caso é melhor utilizar a função de `Consultas.ObterListaDeEnderecos();`.
  
 Exemplo
 
