@@ -14,7 +14,7 @@ O objeto enderecoBase terá as seguintes informações:
 
 `Logradouro: Praça dos Três Poderes`
 
-`Cidade: Brasília`
+`Localidade: Brasília`
 
 `Bairro: Zona Cívico-Administrativa`
 
