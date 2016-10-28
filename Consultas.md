@@ -10,7 +10,9 @@ Observações: é bom sempre chamar os métodos de consulta dentro de um bloco T
 
 `enderecoBase = Consultas.ObterEnderecoCompleto("70160900");`
 
-__Atenção__: colocar apenas CEP não formatado!
+ou
+
+`enderecoBase = Consultas.ObterEnderecoCompleto("70160-900");`
 
 O objeto enderecoBase terá as seguintes informações:
 
