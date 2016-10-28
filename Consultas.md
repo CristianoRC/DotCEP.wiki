@@ -2,7 +2,7 @@
 
 Você pode obter todas as informações sobre um endereço atravéz de um CEP, utilizando o método `Consultas.ObterEnderecoCompleto(CEP)`, ele retornará um objeto do tipo [Endereco](https://github.com/CristianoRC/DotCEP/blob/master/DotCep/DotCep/Endereco.cs).
 
-Observações: é bom sempre chamar os métodos de consulta dentro de um bloco Try...Catch, para não ter problema de exceção não tratado, pois se não houver conexão com a internet ele lançará uma exceção.ATENÇÃO: colocar apenas CEP não formatado!
+Observações: é bom sempre chamar os métodos de consulta dentro de um bloco Try...Catch, para não ter problema de exceção não tratado, pois se não houver conexão com a internet ele lançará uma exceção.
 
 **Exemplo**
 
