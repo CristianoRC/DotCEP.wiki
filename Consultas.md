@@ -49,14 +49,3 @@ Você pode obter a lista de endereços atravéz de três informações: UF, Cida
 A saida será: [Enderecos.txt](https://github.com/CristianoRC/DotCEP/blob/master/Exemplos/Enderecos.txt)
 
 ***
-
-## Consulta de CEP
-
-Você pode obter um CEP atravéz de quatro informações: UF, Cidade, Logradouro e se você quer que retorne esse CEP já formatado. 
-Só irá retornar um valor se as informações repassadas forem únicas, se o logradouro tiver dois ou mais CEP ele não irá retornar nada, e nesse caso é melhor utilizar a função de `Consultas.ObterListaDeEnderecos();`.
- 
-Exemplo
-
-`string CEP = Consultas.ObterCEP(UF.RS, "Pelotas", "Avenida Saldanha Marinho", true);`
-
-A saida será: 96020-370.
