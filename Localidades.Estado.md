@@ -8,6 +8,8 @@
 > * **Sigla**
 > * **Nome**
 
+**Exemplo**
+
 `List<DotCEP.Localidades.Estado> lista = DotCEP.Localidades.Estado.ObterListaDeEstados();`
 
 `foreach (var item in lista)`
