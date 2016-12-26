@@ -12,10 +12,10 @@
 
 `List<DotCEP.Localidades.Estado> lista = DotCEP.Localidades.Estado.ObterListaDeEstados();`
 
-			foreach (var item in lista)
-			{
-				Console.WriteLine(String.Format("\nCódigo: {0} \rSigla: {1} \rNome: {2}", item.Codigo, item.Sigla, item.Nome));
-			}
+	foreach (var item in lista)
+	{
+		Console.WriteLine(String.Format("\nCódigo: {0} \rSigla: {1} \rNome: {2}", item.Codigo, item.Sigla, item.Nome));
+	}
 
 
 Saida: [Resultado](https://gist.github.com/CristianoRC/f48212320d461f2030b8faa004ef26e1)
