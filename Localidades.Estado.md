@@ -1,4 +1,4 @@
-##Informações de estados Brasileiro##
+##Informações de estados Brasileiros##
 
 ### Listagem dos estados brasileiros
 
