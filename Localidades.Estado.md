@@ -18,7 +18,7 @@
 	}
 
 
-Saida: [Resultado](https://gist.github.com/CristianoRC/f48212320d461f2030b8faa004ef26e1)
+Saída: [Resultado](https://gist.github.com/CristianoRC/f48212320d461f2030b8faa004ef26e1)
 
 ***
 ### Você pode buscar o nome, código e a sigla de um estado brasileiro  de uma forma fácil.
@@ -27,7 +27,7 @@ Saida: [Resultado](https://gist.github.com/CristianoRC/f48212320d461f2030b8faa00
 
 `DotCEP.Localidades.Estado.ObterNomeDoEstado(43)`
 
-Saida:`Rio Grande do Sul`
+Saída:`Rio Grande do Sul`
 
 
 ***
@@ -35,7 +35,7 @@ Saida:`Rio Grande do Sul`
 
 `DotCEP.Localidades.Estado.ObterNomeDoEstado("SP")`
 
-Saida:`Sao Paulo`
+Saída:`Sao Paulo`
 
 
 ***
@@ -43,7 +43,7 @@ Saida:`Sao Paulo`
 
 `DotCEP.Localidades.Estado.ObterCodigoDoEstado("RS")`
 
-Saida:`43`
+Saída:`43`
 
 
 ***
@@ -51,7 +51,7 @@ Saida:`43`
 
 `DotCEP.Localidades.Estado.ObterSiglaDoEstado(43)`
 
-Saida:`RS`
+Saída:`RS`
 
 
 ***
@@ -59,4 +59,4 @@ Saida:`RS`
 
 `DotCEP.Localidades.Estado.ObterSiglaDoEstado("Sao Paulo")`
 
-Saida:`SP`
+Saída:`SP`
