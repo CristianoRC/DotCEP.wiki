@@ -1,8 +1,8 @@
-Você pode formatar o seu CEP ele estando como String ou uint, basta utilizar a função `formatacao.FormatarCEP()`.
-Você passa por parâmetro o valor do CEP e ele retorna um CEP já formatado em formatdo de String, mas se você passar um CEP já formatado ou que não sejá um CEP válido a função ira retornar uma `String.Empty`.
+Você pode formatar o seu CEP ele estando como String, basta utilizar a função `formatacao.FormatarCEP()`.
+Você passa por parâmetro o valor do CEP e ele retorna um CEP já formatado em formatdo de String, mas se você passar um CEP já formatado ou que não seja um CEP válido a função ira retornar uma `String.Empty`.
 
 **Exemplo**
 
-**`String saida = Formatacao.FormatarCEP("70160900");`**
+**`String saída = Formatacao.FormatarCEP("70160900");`**
 
-A saida vai ser: "70160-900".
+A saída vai ser: 70160-900.
