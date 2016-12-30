@@ -10,13 +10,14 @@
 
 **Exemplo**
 
-`List<DotCEP.Localidades.Estado> lista = DotCEP.Localidades.Estado.ObterListaDeEstados();`
+```c#
+List<DotCEP.Localidades.Estado> lista = DotCEP.Localidades.Estado.ObterListaDeEstados();
 
-	foreach (var item in lista)
-	{
-		Console.WriteLine(String.Format("\nCódigo: {0} \rSigla: {1} \rNome: {2}", item.Codigo, item.Sigla, item.Nome));
-	}
-
+foreach (var item in lista)
+{
+	Console.WriteLine(String.Format("\nCódigo: {0} \rSigla: {1} \rNome: {2}", item.Codigo, item.Sigla, item.Nome));
+}
+```
 
 Saída: [Resultado](https://gist.github.com/CristianoRC/f48212320d461f2030b8faa004ef26e1)
 
@@ -25,38 +26,40 @@ Saída: [Resultado](https://gist.github.com/CristianoRC/f48212320d461f2030b8faa0
 
 **Exemplos**
 
-`DotCEP.Localidades.Estado.ObterNomeDoEstado(43)`
+```c#
+DotCEP.Localidades.Estado.ObterNomeDoEstado(43)
+```
 
 Saída:`Rio Grande do Sul`
 
 
 ***
 
-
-`DotCEP.Localidades.Estado.ObterNomeDoEstado("SP")`
-
+```c#
+DotCEP.Localidades.Estado.ObterNomeDoEstado("SP")
+```
 Saída:`Sao Paulo`
 
 
 ***
 
-
-`DotCEP.Localidades.Estado.ObterCodigoDoEstado("RS")`
+```c#
+DotCEP.Localidades.Estado.ObterCodigoDoEstado("RS")
+```
 
 Saída:`43`
 
 
 ***
 
-
-`DotCEP.Localidades.Estado.ObterSiglaDoEstado(43)`
-
+```c#
+DotCEP.Localidades.Estado.ObterSiglaDoEstado(43)
+```
 Saída:`RS`
 
 
 ***
-
-
-`DotCEP.Localidades.Estado.ObterSiglaDoEstado("Sao Paulo")`
-
+```c#
+DotCEP.Localidades.Estado.ObterSiglaDoEstado("Sao Paulo")
+```
 Saída:`SP`
