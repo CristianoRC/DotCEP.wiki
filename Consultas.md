@@ -1,19 +1,25 @@
 ## Consulta de endereço via CEP
 
-Você pode obter todas as informações sobre um endereço atravéz de um CEP, utilizando o método `Consultas.ObterEnderecoCompleto(CEP)`, ele retornará um objeto do tipo [Endereco](https://github.com/CristianoRC/DotCEP/blob/master/DotCep/DotCep/Endereco.cs).
+Você pode obter todas as informações sobre um endereço atravéz de um CEP, utilizando o método 
+`Consultas.ObterEnderecoCompleto(CEP)`, ele retornará um objeto do tipo [Endereco](https://github.com/CristianoRC/DotCEP/blob/master/DotCep/DotCep/Endereco.cs).
 
 Observações: é bom sempre chamar os métodos de consulta dentro de um bloco Try...Catch, para não ter problema de exceção não tratado, pois se não houver conexão com a internet ele lançará uma exceção.
 
 **Exemplo**
 
-`Endereco enderecoBase = new Endereco();`
+```c#
+Endereco enderecoBase = new Endereco();
+```
 
-`enderecoBase = Consultas.ObterEnderecoCompleto("70160900");`
+```c#
+enderecoBase = Consultas.ObterEnderecoCompleto("70160900");
+```
 
 ou
 
-`enderecoBase = Consultas.ObterEnderecoCompleto("70160-900");`
-
+```c#
+enderecoBase = Consultas.ObterEnderecoCompleto("70160-900");
+```
 O objeto enderecoBase terá as seguintes informações:
 
 `CEP: 70160-900`
@@ -42,9 +48,13 @@ Você pode obter a lista de endereços atravéz de três informações: UF, Cida
 
 **Exemplo**
 
-`List<Endereco> enderecos = new List<Endereco>();`
+```c#
+List<Endereco> enderecos = new List<Endereco>();
+```
 
-``enderecos = Consultas.ObterListaDeEnderecos(UF.RS, "Porto Alegre", "Olavo");``
+```c#
+enderecos = Consultas.ObterListaDeEnderecos(UF.RS, "Porto Alegre", "Olavo");
+```
 
 A saida será: [Enderecos.txt](https://github.com/CristianoRC/DotCEP/blob/master/Exemplos/Enderecos.txt)
 
