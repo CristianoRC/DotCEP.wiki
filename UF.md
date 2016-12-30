@@ -6,7 +6,7 @@ O UF(Unidades federativas do Brasil) é um [enum](https://msdn.microsoft.com/pt-
 Exemplo de utilização do enum UF na Consulta de Cep.
 
 ```c#
-**Consultas.ObterCEP(UF.RS, "Porto Alegre", "Olavo", true);**
+Consultas.ObterCEP(UF.RS, "Porto Alegre", "Olavo", true);
 ```
 
 ***
