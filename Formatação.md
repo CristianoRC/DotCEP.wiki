@@ -3,6 +3,8 @@ Você passa por parâmetro o valor do CEP e ele retorna um CEP já formatado em 
 
 **Exemplo**
 
-**`String saída = Formatacao.FormatarCEP("70160900");`**
+```c#
+**String saída = Formatacao.FormatarCEP("70160900");**
+```
 
 A saída vai ser: 70160-900.
