@@ -50,9 +50,7 @@ Você pode obter a lista de endereços atravéz de três informações: UF, Cida
 
 ```c#
 List<Endereco> enderecos = new List<Endereco>();
-```
 
-```c#
 enderecos = Consultas.ObterListaDeEnderecos(UF.RS, "Porto Alegre", "Olavo");
 ```
 
