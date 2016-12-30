@@ -5,61 +5,63 @@ O UF(Unidades federativas do Brasil) é um [enum](https://msdn.microsoft.com/pt-
 
 Exemplo de utilização do enum UF na Consulta de Cep.
 
-**`Consultas.ObterCEP(UF.RS, "Porto Alegre", "Olavo", true);`**
+```c#
+**Consultas.ObterCEP(UF.RS, "Porto Alegre", "Olavo", true);**
+```
 
 ***
 **Lista de UF:**
+```
+AC - Acre
 
-`AC - Acre`
+AL - Alagoas
 
-`AL - Alagoas`
+AP - Amapá
 
-`AP - Amapá`
+AM - Amazonas
 
-`AM - Amazonas`
+BA - Bahia
 
-`BA - Bahia`
+CE - Ceará
 
-`CE - Ceará`
+DF - Distrito Federal
 
-`DF - Distrito Federal`
+ES  - Espírito Santo
 
-`ES  - Espírito Santo`
+GO - Goiás
 
-`GO - Goiás`
+MA - Maranhão
 
-`MA - Maranhão`
+MT - Mato Grosso
 
-`MT - Mato Grosso`
+MS - Mato Grosso do Sul
 
-`MS - Mato Grosso do Sul`
+MG - Minas Gerais
 
-`MG - Minas Gerais`
+PA - Pará
 
-`PA - Pará`
+PB - Paraíba
 
-`PB - Paraíba`
+PR - Paraná
 
-`PR - Paraná`
+PE - Pernambuco
 
-`PE - Pernambuco`
+PI - Piauí
 
-`PI - Piauí`
+RR - Roraima
 
-`RR - Roraima`
+RO - Rondônia
 
-`RO - Rondônia`
+RJ - Rio de Janeiro
 
-`RJ - Rio de Janeiro`
+RN - Rio Grande do Norte
 
-`RN - Rio Grande do Norte`
+RS - Rio Grande do Sul
 
-`RS - Rio Grande do Sul`
+SC - Santa Catarina
 
-`SC - Santa Catarina`
+SP - São Paulo
 
-`SP - São Paulo`
+SE - Sergipe
 
-`SE - Sergipe`
-
-`TO - Tocantins`
+TO - Tocantins
