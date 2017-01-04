@@ -19,11 +19,11 @@ Nesse caso a saida dos dois será `true`, pois os dois são válidos.
 **Exemplos de verificação de existência**
 
 ``` c#
-bool PrimeiraSaida = DotCEP.Validacoes.VerificarValidadeDoCep("70160-900");
+bool PrimeiraSaida = DotCEP.Validacoes.VerificarExistenciaDoCEP("70160-900");
 ```
 
 ``` c#
-bool SegundaSaida  = DotCEP.Validacoes.VerificarValidadeDoCep("70160-901");
+bool SegundaSaida  = DotCEP.Validacoes.VerificarExistenciaDoCEP("70160-901");
 ```
 
 A primeira saida será `true` e a segunda sera `false`, pois apesar do segundo CEP ser válido ele não existe.
