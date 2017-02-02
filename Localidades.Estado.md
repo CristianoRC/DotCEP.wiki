@@ -1,12 +1,12 @@
 ##Informações de estados Brasileiros##
 
-### Listagem dos estados brasileiros
-
 **Informações disponíveis**
 
 > * **Código**
 > * **Sigla**
 > * **Nome**
+
+### Listagem dos estados brasileiros
 
 **Exemplo**
 
