@@ -1,12 +1,12 @@
 ##Informações de municípios brasileiros##
 
-### Listagem dos estados brasileiros
-
 **Informações disponíveis**
 
 > * **Código**
 > * **Código Estado**
 > * **Nome**
+
+### Listagem dos estados brasileiros
 
 
 Você pode executar essa busca de dois modos:
