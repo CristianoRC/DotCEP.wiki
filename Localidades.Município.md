@@ -19,11 +19,6 @@ Você pode executar essa busca de dois modos:
 
 ```c#
 List<DotCEP.Localidades.Municipio> Lista = DotCEP.Localidades.Municipio.ObterListaDeMunicipio(DotCEP.UF.RS);
-
-foreach (var item in Lista)
-{
-	Console.WriteLine("\nCódigo:{0} \rCódigo Estado:{1} \rNome:{2}", item.Codigo, item.CodigoEstado, item.Nome);
-}
 ```
 Saída: [Resultado](https://gist.github.com/CristianoRC/092b8b3610d628dba95675260298a042)
 
