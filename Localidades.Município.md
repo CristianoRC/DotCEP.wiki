@@ -38,6 +38,18 @@ Saída: `4302303`
 
 ***
 
+### Nome do município
+
+Passando o código do município ele retornará o seu nome.
+
+```c#
+DotCEP.Localidades.Municipio.ObterNomeDoMunicipio(3550308)
+```
+
+Saída: `São Paulo`
+
+***
+
 ### Informações de um município
 
 Passando o código ou o nome do município a saída será a mesma.
@@ -60,14 +72,3 @@ Console.WriteLine(String.Format("{0} {1} {2}", municipioBase.Codigo, municipioBa
 ```
 
 Saída: `4314407 43 Pelotas`
-
-***
-### Nome do município
-
-Passando o código do município ele retornará o seu nome.
-
-```c#
-DotCEP.Localidades.Municipio.ObterNomeDoMunicipio(3550308)
-```
-
-Saída: `São Paulo`
