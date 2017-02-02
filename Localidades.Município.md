@@ -18,7 +18,7 @@ Você pode executar essa busca de dois modos:
 **Exemplo**
 
 ```c#
-List<DotCEP.Localidades.Municipio> Lista = DotCEP.Localidades.Municipio.ObterListaDeMunicipio(DotCEP.UF.RS);
+DotCEP.Localidades.Municipio.ObterListaDeMunicipio(DotCEP.UF.RS);
 ```
 Saída: [Resultado](https://gist.github.com/CristianoRC/092b8b3610d628dba95675260298a042)
 
