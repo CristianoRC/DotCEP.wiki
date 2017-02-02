@@ -11,7 +11,7 @@
 **Exemplo**
 
 ```c#
-List<DotCEP.Localidades.Estado> lista = DotCEP.Localidades.Estado.ObterListaDeEstados();
+DotCEP.Localidades.Estado.ObterListaDeEstados();
 ```
 
 Saída: [Resultado](https://gist.github.com/CristianoRC/f48212320d461f2030b8faa004ef26e1)
