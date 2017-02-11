@@ -9,11 +9,13 @@
 ### Listagem dos estados brasileiros
 
 
-Você pode executar essa busca de dois modos:
+Você pode executar essa busca de três modos:
 
 1. Sem passar parâmetros que retornará todos os municípios brasileiros.
 
 1. Passando por parâmetro a UF(Unidades federativas do Brasil) do estado, isso retornará todos os municípios dele.
+
+1. Passando uma string com a Sigla do estado.
 
 **Exemplo**
 
