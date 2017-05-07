@@ -1,5 +1,3 @@
-##Informações de estados Brasileiros##
-
 **Informações disponíveis**
 
 > * **Código**
