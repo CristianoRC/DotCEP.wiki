@@ -1,5 +1,3 @@
-##Informações de municípios brasileiros##
-
 **Informações disponíveis**
 
 > * **Código**
