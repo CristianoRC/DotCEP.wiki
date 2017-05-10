@@ -46,6 +46,16 @@ Saída:`43`
 ***
 
 ```c#
+DotCEP.Localidades.Estado.ObterCodigoDoEstado("Rio Grande do Sul")
+```
+
+Saída:`43`
+
+
+***
+
+
+```c#
 DotCEP.Localidades.Estado.ObterSiglaDoEstado(43)
 ```
 Saída:`RS`
