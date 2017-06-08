@@ -18,7 +18,7 @@ Você pode executar essa busca de três modos:
 **Exemplo**
 
 ```c#
-DotCEP.Localidades.Municipio.ObterListaDeMunicipio(DotCEP.UF.RS);
+DotCEP.Localidades.Municipio.ObterListaDeMunicipio();
 DotCEP.Localidades.Municipio.ObterListaDeMunicipio(DotCEP.UF.RS);
 DotCEP.Localidades.Municipio.ObterListaDeMunicipio("RS");
 DotCEP.Localidades.Municipio.ObterListaDeMunicipio("Rio Grande do Sul");
