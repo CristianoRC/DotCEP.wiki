@@ -30,10 +30,13 @@ Saída: [Resultado](https://gist.github.com/CristianoRC/092b8b3610d628dba9567526
 
 ### Obtenção do código do município
 
-Para a obtenção do código do município você precisar passar duas informações por parâmetro, o nome e  a UF do seu estado, deve ser passado essas duas informações, pois no Brasil Uma em cada 11 cidades do país tem uma homônima.
+Para a obtenção do código do município você precisar passar duas informações por parâmetro, o nome e o código ou o nome ou até mesmo a sigla do seu estado, deve ser passado essas duas informações, pois no Brasil Uma em cada 11 cidades do país tem uma homônima.
 
 ```c#
 DotCEP.Localidades.Municipio.ObterCodigoDoMunicipio("Bom Jesus",DotCEP.UF.PI)
+DotCEP.Localidades.Municipio.ObterCodigoDoMunicipio("Pelotas","RS")
+DotCEP.Localidades.Municipio.ObterCodigoDoMunicipio("Pelotas","Rio Grande do Sul")
+DotCEP.Localidades.Municipio.ObterCodigoDoMunicipio("Pelotas",43)
 ```
 
 Saída: `4302303`
