@@ -67,9 +67,12 @@ DotCEP.Localidades.Municipio municipioBase = new DotCEP.Localidades.Municipio();
 
 municipioBase = DotCEP.Localidades.Municipio.ObterInformacoesDoMunicipio(4314407);
 
-ou
-
 municipioBase = DotCEP.Localidades.Municipio.ObterInformacoesDoMunicipio("Pelotas",DotCEP.UF.RS);
+
+municipioBase = DotCEP.Localidades.Municipio.ObterInformacoesDoMunicipio("Pelotas", "RS");
+
+municipioBase = DotCEP.Localidades.Municipio.ObterInformacoesDoMunicipio("Pelotas","Rio Grande do Sul");
+
 
 ```
 
