@@ -13,12 +13,15 @@ Você pode executar essa busca de três modos:
 
 1. Passando por parâmetro a UF(Unidades federativas do Brasil) do estado, isso retornará todos os municípios dele.
 
-1. Passando uma string com a Sigla do estado.
+1. Passando uma string com a Sigla do estado ou o nome Do Estado.
 
 **Exemplo**
 
 ```c#
 DotCEP.Localidades.Municipio.ObterListaDeMunicipio(DotCEP.UF.RS);
+DotCEP.Localidades.Municipio.ObterListaDeMunicipio(DotCEP.UF.RS);
+DotCEP.Localidades.Municipio.ObterListaDeMunicipio("RS");
+DotCEP.Localidades.Municipio.ObterListaDeMunicipio("Rio Grande do Sul");
 ```
 Saída: [Resultado](https://gist.github.com/CristianoRC/092b8b3610d628dba95675260298a042)
 
