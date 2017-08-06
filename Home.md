@@ -21,4 +21,4 @@ Ou você pode instalar diretamente pela ferremnta gráfica que está desponível
 
 **_IMPORTANTE!_**
 
-O pacote irá criar uma pasta com nome DotCEP no diretório do seu projeto, que contém os arquivos necessários para o funcionamento da biblioteca. Você deve copiar todos os arquivos que estão na pasta(inclusive a pasta Cache) e colar nas pastas `bin/Debug` e `bin/Release` se for um projeto desktop. Se o seu projeto for WEB, basta copia-los para pasta do seu projeto(onde o servidor é iniciado).
+O pacote irá criar uma pasta com nome DotCEP no diretório do seu projeto, que contém os arquivos necessários para o funcionamento da biblioteca. Você deve copiar todos os arquivos que estão na pasta(inclusive a pasta Cache) e colar nas pastas `bin/Debug` e `bin/Release` se for um projeto desktop.
