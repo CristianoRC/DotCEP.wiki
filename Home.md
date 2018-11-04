@@ -1,6 +1,6 @@
 ![Logo](https://camo.githubusercontent.com/4b432b832c20bed64f9edfcb4b2d32a921e27e88/687474703a2f2f692e696d6775722e636f6d2f313258363332612e706e67)
 
-Documentação para versões 1.2.x: [Documentação](https://github.com/CristianoRC/DotCEP/wiki/Home-1.2.x)
+**Documentação para versões 1.2.x**: [Documentação](https://github.com/CristianoRC/DotCEP/wiki/Home-1.2.x)
 
 wiki
 ============
