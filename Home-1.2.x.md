@@ -3,12 +3,12 @@
 wiki
 ============
 
- * [Consultas](https://github.com/CristianoRC/DotCEP/wiki/Consultas)
- * [Formatações](https://github.com/CristianoRC/DotCEP/wiki/Formata%C3%A7%C3%A3o)
- * [Localidades.Estado](https://github.com/CristianoRC/DotCEP/wiki/Localidades.Estado)
- * [Localidades.Município](https://github.com/CristianoRC/DotCEP/wiki/Localidades.Munic%C3%ADpio)
- * [Validações](https://github.com/CristianoRC/DotCEP/wiki/Valida%C3%A7%C3%B5es)
- * [UF](https://github.com/CristianoRC/DotCEP/wiki/UF)
+ * [Consultas](https://github.com/CristianoRC/DotCEP/wiki/Consultas-1.2.x)
+ * [Formatações](https://github.com/CristianoRC/DotCEP/wiki/Formata%C3%A7%C3%A3o-1.2.x)
+ * [Localidades.Estado](https://github.com/CristianoRC/DotCEP/wiki/Localidades.Estado-1.2.x)
+ * [Localidades.Município](https://github.com/CristianoRC/DotCEP/wiki/Localidades.Munic%C3%ADpio-1.2.x)
+ * [Validações](https://github.com/CristianoRC/DotCEP/wiki/Valida%C3%A7%C3%B5es-1.2.x)
+ * [UF](https://github.com/CristianoRC/DotCEP/wiki/UF-1.2.x)
 
 
 
