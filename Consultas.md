@@ -1,4 +1,4 @@
-## Consulta de endereço via CEP
+## Consulta de endereço - CEP
 
 Você pode obter todas as informações sobre um endereço atravéz de um CEP, utilizando o método 
 `Consultas.ObterEnderecoCompleto(CEP)`, ele retornará um objeto do tipo [Endereco](https://github.com/CristianoRC/DotCEP/blob/master/DotCep/DotCep/Endereco.cs).
